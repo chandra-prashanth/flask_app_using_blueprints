@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block title %} Books {% endblock %}
+
+{% block content %}
+        <h1>Create Book </h1>
+        <form action="{{ url_for('books.create') }}" method="POST"> 
+            <input type="text" name="title" placeholder="Title" required="required">
+            <input type="text" name="author" placeholder="Author" required="required">
+            <input type="submit" value="create_book">
+        </form>
+{% endblock %}
+

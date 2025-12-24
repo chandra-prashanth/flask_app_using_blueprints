@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block title %} Members {% endblock %}
+
+{% block content %}
+        <h1>Home Page </h1>
+        <a href = "{{ url_for('books.index') }}">Books</a>
+        <a href = "{{ url_for('members.index') }}">Members</a>
+{% endblock %}
+
